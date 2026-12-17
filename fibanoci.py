@@ -6,6 +6,7 @@ def fibonacci(n):
         series.append(a)
         a, b = b, a + b
     return series
+    
     return series
 
 print("Fibonacci (first 10):", fibonacci(10))
