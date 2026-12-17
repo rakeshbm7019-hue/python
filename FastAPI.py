@@ -19,6 +19,7 @@ def read_root():
 
 # POST endpoint to add an item
 @app.post("/items/")
+
 def create_item(item: Item):
     return {"item": item, "status": "Item created successfully"}
 
