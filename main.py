@@ -7,6 +7,7 @@ def worker(task):
     task_id, value = task
     time.sleep(1)  # simulate heavy work
     return (task_id, value ** 2)
+    
 
 def producer(queue, n=10):
     for i in range(n):
