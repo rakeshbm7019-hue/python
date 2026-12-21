@@ -1,12 +1,8 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-
 app = FastAPI()
-
 # Define a request body model
 class Item(BaseModel):
-
-  
     name: str
     price: float
     
