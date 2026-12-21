@@ -1,6 +1,5 @@
 import os
 import zipfile
-
 def zip_text_files(directory, output_zip):
     with zipfile.ZipFile(output_zip, 'w') as zipf:
         for root, _, files in os.walk(directory):
